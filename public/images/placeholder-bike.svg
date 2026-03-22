@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+<rect width="640" height="360" rx="24" fill="#101828"/>
+<path d="M156 240C179.196 240 198 221.196 198 198C198 174.804 179.196 156 156 156C132.804 156 114 174.804 114 198C114 221.196 132.804 240 156 240Z" stroke="#FF5F1F" stroke-width="12"/>
+<path d="M482 240C505.196 240 524 221.196 524 198C524 174.804 505.196 156 482 156C458.804 156 440 174.804 440 198C440 221.196 458.804 240 482 240Z" stroke="#FF5F1F" stroke-width="12"/>
+<path d="M188 198H262L318 142H390L442 198" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 198L214 126H292" stroke="#98A2B3" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="312" fill="white" font-size="32" text-anchor="middle" font-family="Arial">WebCar Bike</text>
+</svg>

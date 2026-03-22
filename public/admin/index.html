@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebCar Admin Dashboard</title>
+    <link rel="stylesheet" href="/admin/css/admin.css" />
+  </head>
+  <body>
+    <div class="admin-layout">
+      <aside class="sidebar">
+        <h1>WebCar Admin</h1>
+        <button class="tab-btn active" data-tab="products">Sản phẩm</button>
+        <button class="tab-btn" data-tab="posts">Tin tức</button>
+        <button class="tab-btn" data-tab="contacts">Liên hệ</button>
+      </aside>
+
+      <main class="admin-main">
+        <section class="admin-card login-card">
+          <h2>Đăng nhập admin</h2>
+          <form id="loginForm" class="grid-form two-col">
+            <input name="email" type="email" placeholder="Email admin" required />
+            <input name="password" type="password" placeholder="Mật khẩu" required />
+            <button class="btn" type="submit">Đăng nhập</button>
+            <button id="logoutBtn" class="btn btn-secondary" type="button">Đăng xuất</button>
+          </form>
+          <p id="loginMessage"></p>
+          <small>
+            Gợi ý khởi tạo admin: POST <code>/api/auth/seed-admin</code> với JSON gồm name, email,
+            password.
+          </small>
+        </section>
+
+        <section id="products" class="admin-card tab-panel active">
+          <div class="panel-header">
+            <h2>Quản lý sản phẩm</h2>
+            <p>Thêm / sửa / xóa xe, upload ảnh local.</p>
+          </div>
+          <form id="productForm" class="grid-form">
+            <input type="hidden" name="id" />
+            <input name="name" placeholder="Tên xe" required />
+            <input name="brand" placeholder="Hãng xe" required />
+            <select name="category" required>
+              <option value="">Chọn loại xe</option>
+              <option value="Xe số">Xe số</option>
+              <option value="Xe tay ga">Xe tay ga</option>
+              <option value="Xe côn tay">Xe côn tay</option>
+              <option value="Xe điện">Xe điện</option>
+            </select>
+            <input name="price" type="number" placeholder="Giá bán" required />
+            <input name="stock" type="number" placeholder="Tồn kho" />
+            <input name="engine" placeholder="Động cơ" />
+            <input name="power" placeholder="Công suất" />
+            <input name="fuelCapacity" placeholder="Dung tích bình xăng" />
+            <input name="weight" placeholder="Khối lượng" />
+            <input name="colors" placeholder="Màu sắc, cách nhau dấu phẩy" />
+            <label class="checkbox"><input name="featured" type="checkbox" /> Nổi bật</label>
+            <input name="image" type="file" accept="image/*" />
+            <textarea name="description" rows="4" placeholder="Mô tả sản phẩm" required></textarea>
+            <div class="actions">
+              <button class="btn" type="submit">Lưu sản phẩm</button>
+              <button id="resetProductForm" class="btn btn-secondary" type="button">Làm mới</button>
+            </div>
+          </form>
+          <div id="adminProducts" class="data-list"></div>
+        </section>
+
+        <section id="posts" class="admin-card tab-panel">
+          <div class="panel-header">
+            <h2>Quản lý tin tức</h2>
+          </div>
+          <form id="postForm" class="grid-form">
+            <input type="hidden" name="id" />
+            <input name="title" placeholder="Tiêu đề bài viết" required />
+            <input name="image" type="file" accept="image/*" />
+            <textarea name="excerpt" rows="3" placeholder="Tóm tắt ngắn" required></textarea>
+            <textarea name="content" rows="6" placeholder="Nội dung chi tiết" required></textarea>
+            <div class="actions">
+              <button class="btn" type="submit">Lưu bài viết</button>
+              <button id="resetPostForm" class="btn btn-secondary" type="button">Làm mới</button>
+            </div>
+          </form>
+          <div id="adminPosts" class="data-list"></div>
+        </section>
+
+        <section id="contacts" class="admin-card tab-panel">
+          <div class="panel-header">
+            <h2>Danh sách form liên hệ</h2>
+          </div>
+          <div id="adminContacts" class="data-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/admin/js/admin.js"></script>
+  </body>
+</html>
