@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebCar - Website bán xe gắn máy</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar container">
+        <div class="logo">WebCar</div>
+        <div class="nav-links">
+          <a href="#products">Sản phẩm</a>
+          <a href="#blog">Tin tức</a>
+          <a href="#contact">Liên hệ</a>
+          <a href="/admin">Admin</a>
+        </div>
+      </nav>
+      <div class="hero-content container">
+        <div>
+          <span class="badge">Showroom xe gắn máy hiện đại</span>
+          <h1>Mua xe gắn máy chính hãng, giá tốt, giao nhanh.</h1>
+          <p>
+            Khám phá xe số, xe tay ga, xe côn tay và xe điện với giao diện đẹp, responsive,
+            có tìm kiếm và lọc thông minh.
+          </p>
+          <a class="btn" href="#products">Xem danh sách xe</a>
+        </div>
+        <div class="hero-card">
+          <h3>Tính năng nổi bật</h3>
+          <ul>
+            <li>REST API chuẩn MVC cho backend</li>
+            <li>JWT auth cho admin dashboard</li>
+            <li>Upload ảnh local bằng Multer</li>
+            <li>Form liên hệ gửi email Gmail qua Nodemailer</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="container filters" id="products">
+        <div>
+          <h2>Danh sách xe gắn máy</h2>
+          <p>Trang chủ hiển thị xe nổi bật, hỗ trợ tìm kiếm, lọc theo giá và loại xe.</p>
+        </div>
+        <div class="filter-bar">
+          <input id="keyword" type="text" placeholder="Tìm theo tên hoặc hãng xe..." />
+          <select id="category">
+            <option value="">Tất cả loại xe</option>
+            <option value="Xe số">Xe số</option>
+            <option value="Xe tay ga">Xe tay ga</option>
+            <option value="Xe côn tay">Xe côn tay</option>
+            <option value="Xe điện">Xe điện</option>
+          </select>
+          <input id="minPrice" type="number" placeholder="Giá từ" />
+          <input id="maxPrice" type="number" placeholder="Giá đến" />
+          <button id="searchBtn" class="btn">Lọc</button>
+        </div>
+        <div id="productList" class="product-grid"></div>
+        <div id="pagination" class="pagination"></div>
+      </section>
+
+      <section class="container detail-section">
+        <div class="section-title">
+          <h2>Chi tiết sản phẩm</h2>
+          <p>Khi chọn xe, hệ thống sẽ hiển thị ảnh, mô tả và thông số kỹ thuật.</p>
+        </div>
+        <div id="productDetail" class="detail-card empty-state">Chọn một sản phẩm để xem chi tiết.</div>
+      </section>
+
+      <section class="blog-section" id="blog">
+        <div class="container">
+          <div class="section-title light">
+            <h2>Tin tức & tư vấn</h2>
+            <p>Blog về kinh nghiệm chọn mua, bảo dưỡng và xu hướng xe mới.</p>
+          </div>
+          <div id="postList" class="post-grid"></div>
+        </div>
+      </section>
+
+      <section class="container contact-section" id="contact">
+        <div>
+          <h2>Liên hệ tư vấn</h2>
+          <p>Điền thông tin để gửi yêu cầu tư vấn trực tiếp về Gmail admin.</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input name="fullName" placeholder="Họ tên" required />
+          <input name="email" type="email" placeholder="Email" required />
+          <input name="phone" placeholder="Số điện thoại" required />
+          <textarea name="message" rows="5" placeholder="Nội dung liên hệ" required></textarea>
+          <button class="btn" type="submit">Gửi liên hệ</button>
+          <p id="contactMessage"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="/js/main.js"></script>
+  </body>
+</html>

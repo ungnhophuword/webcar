@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+<rect width="640" height="360" rx="24" fill="#1D2939"/>
+<rect x="88" y="74" width="464" height="212" rx="18" fill="#fff"/>
+<rect x="124" y="112" width="240" height="18" rx="9" fill="#FF5F1F"/>
+<rect x="124" y="150" width="392" height="12" rx="6" fill="#98A2B3"/>
+<rect x="124" y="176" width="392" height="12" rx="6" fill="#98A2B3"/>
+<rect x="124" y="202" width="320" height="12" rx="6" fill="#98A2B3"/>
+<text x="320" y="312" fill="white" font-size="32" text-anchor="middle" font-family="Arial">WebCar News</text>
+</svg>
